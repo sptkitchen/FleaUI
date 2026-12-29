@@ -1,0 +1,337 @@
+{
+  "hk": {
+    "Scale": 0.95
+  },
+  "iwi": {
+    "Scale": 0.95
+  },
+  "colt": {
+    "Scale": 1
+  },
+  "cmmg": {
+    "Scale": 1.05
+  },
+  "magpul": {
+    "Scale": 1.05
+  },
+  "deserttech": {
+    "Scale": 1.15,
+    "CompactExclusions": [
+      [
+        0,
+        0.9,
+        1,
+        0.1
+      ]
+    ]
+  },
+  "barrett": {
+    "Mask": "DarkInk"
+  },
+  "triplek": {
+    "Mask": "Grayscale",
+    "Scale": 0.85
+  },
+  "highstandard": {
+    "Mask": "Grayscale",
+    "Scale": 0.9
+  },
+  "wilsoncombat": {
+    "Mask": "Grayscale"
+  },
+  "ar500": {
+    "Mask": "Grayscale"
+  },
+  "fort": {
+    "Mask": "LightInk",
+    "Scale": 1.1,
+    "CompactCrop": [
+      0.2336,
+      0.414,
+      0.5514,
+      0.1406
+    ],
+    "InkThreshold": 0.3
+  },
+  "trijicon": {
+    "Mask": "Grayscale",
+    "ShadeFloor": 0.35,
+    "Scale": 1.45,
+    "CompactExclusions": [
+      [
+        0.35,
+        0.7,
+        0.65,
+        0.3
+      ]
+    ]
+  },
+  "accuracy": {
+    "Mask": "Grayscale"
+  },
+  "reptilia": {
+    "Mask": "DarkInk"
+  },
+  "benelli": {
+    "Mask": "DarkInk"
+  },
+  "burris": {
+    "Mask": "DarkInk"
+  },
+  "steiner": {
+    "Mask": "DarkInk"
+  },
+  "molot": {
+    "Mask": "DarkInk"
+  },
+  "armytek": {
+    "Mask": "DarkInk"
+  },
+  "pufgun": {
+    "Mask": "LightInk"
+  },
+  "henry": {
+    "Mask": "DarkInk",
+    "CompactExclusions": [
+      [
+        0,
+        0.83,
+        1,
+        0.17
+      ]
+    ],
+    "Scale": 1.15
+  },
+  "zid": {
+    "Mask": "LightInk"
+  },
+  "belomo": {
+    "Mask": "LightInk"
+  },
+  "nightforce": {
+    "Mask": "LightInk"
+  },
+  "bazalt": {
+    "Mask": "LightInk"
+  },
+  "ottercreeklabs": {
+    "Mask": "Grayscale",
+    "ShadeFloor": 0.38,
+    "Scale": 1.25
+  },
+  "f5mfg": {
+    "Mask": "DarkInk"
+  },
+  "ratworx": {
+    "Mask": "Grayscale",
+    "ShadeFloor": 0.38,
+    "Scale": 1.2
+  },
+  "abarms": {
+    "Mask": "DarkInk"
+  },
+  "tarantactical": {
+    "Mask": "DarkInk"
+  },
+  "eberlestock": {
+    "Mask": "DarkInk"
+  },
+  "norinco": {
+    "Mask": "Alpha"
+  },
+  "stark": {
+    "Mask": "Grayscale"
+  },
+  "arisaka": {
+    "Mask": "DarkInk"
+  },
+  "valmet": {
+    "Mask": "LightInk"
+  },
+  "zulunylongear": {
+    "Mask": "DarkInk"
+  },
+  "spikestactical": {
+    "Mask": "Grayscale"
+  },
+  "phase5": {
+    "Mask": "Grayscale"
+  },
+  "caspianarms": {
+    "Mask": "Grayscale"
+  },
+  "midwest": {
+    "Mask": "Grayscale"
+  },
+  "vortex": {
+    "Mask": "LightInk"
+  },
+  "customsmithmanufacturing": {
+    "Mask": "Grayscale"
+  },
+  "tacticaladvantagearmory": {
+    "Mask": "Grayscale"
+  },
+  "theakguy": {
+    "Mask": "DarkInk"
+  },
+  "3vgear": {
+    "Mask": "DarkInk"
+  },
+  "soe": {
+    "Mask": "DarkInk"
+  },
+  "walkers": {
+    "Mask": "Grayscale"
+  },
+  "alexanderarms": {
+    "Mask": "DarkInk"
+  },
+  "caa": {
+    "Mask": "DarkInk"
+  },
+  "globalordnance": {
+    "Mask": "Grayscale"
+  },
+  "jmac": {
+    "Mask": "Grayscale"
+  },
+  "mesatactical": {
+    "Mask": "Grayscale"
+  },
+  "xssights": {
+    "Mask": "Grayscale"
+  },
+  "ergo": {
+    "Mask": "LightInk"
+  },
+  "palmettostatearmory": {
+    "Mask": "Grayscale"
+  },
+  "sag": {
+    "Mask": "LightInk"
+  },
+  "pikearms": {
+    "Mask": "Grayscale"
+  },
+  "ati": {
+    "Mask": "Grayscale"
+  },
+  "weigand": {
+    "Mask": "DarkInk"
+  },
+  "tommybuilt": {
+    "Mask": "Grayscale"
+  },
+  "anatactical": {
+    "Mask": "DarkInk"
+  },
+  "tapco": {
+    "Mask": "Grayscale"
+  },
+  "f1firearms": {
+    "Mask": "DarkInk"
+  },
+  "cyclone": {
+    "Mask": "LightInk"
+  },
+  "taccom": {
+    "Mask": "Grayscale"
+  },
+  "irregular": {
+    "Mask": "DarkInk"
+  },
+  "gtac": {
+    "Mask": "LightInk"
+  },
+  "yetiwurks": {
+    "Mask": "Grayscale"
+  },
+  "dynaforce": {
+    "Mask": "Grayscale"
+  },
+  "lar": {
+    "Mask": "Grayscale"
+  },
+  "adar": {
+    "Mask": "DarkInk"
+  },
+  "customguns": {
+    "Mask": "DarkInk"
+  },
+  "damageindustries": {
+    "Mask": "DarkInk"
+  },
+  "naroharms": {
+    "Mask": "Grayscale"
+  },
+  "millerbros": {
+    "Mask": "LightInk"
+  },
+  "lac": {
+    "Mask": "Grayscale"
+  },
+  "umtactical": {
+    "Mask": "Grayscale"
+  },
+  "smithenterprise": {
+    "Mask": "DarkInk"
+  },
+  "arsarma": {
+    "Mask": "LightInk",
+    "Scale": 1.35,
+    "CompactExclusions": [
+      [
+        0,
+        0.91,
+        1,
+        0.09
+      ]
+    ]
+  },
+  "danieldefense": {
+    "CompactExclusions": [
+      [
+        0,
+        0.84,
+        1,
+        0.16
+      ]
+    ],
+    "Scale": 1.2
+  },
+  "kac": {
+    "CompactExclusions": [
+      [
+        0.22,
+        0.77,
+        0.78,
+        0.23
+      ]
+    ],
+    "Scale": 1.12
+  },
+  "orsis": {
+    "CompactExclusions": [
+      [
+        0,
+        0.81,
+        1,
+        0.19
+      ]
+    ]
+  },
+  "gemtech": {
+    "CompactExclusions": [
+      [
+        0,
+        0.72,
+        1,
+        0.28
+      ]
+    ]
+  },
+  "steyr": {
+    "Scale": 1.35
+  }
+}

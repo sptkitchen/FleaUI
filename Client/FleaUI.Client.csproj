@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.5.15</Version>
+    <FileVersion>0.5.15.0</FileVersion>
+    <!-- Keep the assembly contract stable across client patch releases. -->
+    <AssemblyVersion>0.5.0.0</AssemblyVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="FleaUI.Brands" />
+    <None Update="Assets\Icons\*.png" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

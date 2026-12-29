@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(SPT_ROOT)</GameRoot>
+    <Authors>SPTKitchen</Authors>
+    <Company>SPTKitchen</Company>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <Interop>$(GameRoot)\BepInEx\interop</Interop>
+    <Core>$(GameRoot)\BepInEx\core</Core>
+    <Runtime>$(GameRoot)\SPT_Runtime</Runtime>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'FleaUI.Client' Or '$(MSBuildProjectName)' == 'FleaUI.Brands' Or '$(MSBuildProjectName)' == 'KitchenItemStudio'">
+    <Compile Condition="'$(MSBuildProjectName)' != 'FleaUI.Brands'" Include="..\LegacyConfig.cs" Link="LegacyConfig.cs"/>
+    <Reference Include="$(Core)\BepInEx.Core.dll;$(Core)\BepInEx.Unity.*.dll;$(Core)\Il2CppInterop.*.dll;$(Core)\0Harmony.dll;$(Core)\SemanticVersioning.dll;$(GameRoot)\BepInEx\plugins\sptushonka\SPTushonka.Common.dll;$(GameRoot)\BepInEx\plugins\sptushonka\SPTushonka.Reflection.dll" Private="false"/>
+    <Reference Include="$(Interop)\Assembly-CSharp.dll;$(Interop)\UnityEngine*.dll;$(Interop)\Unity.TextMeshPro.dll;$(Interop)\Il2Cppmscorlib.dll;$(Interop)\Il2CppSystem*.dll;$(Interop)\Comfort*.dll;$(Interop)\Diz.Binding.dll;$(Interop)\Diz.Jobs.dll;$(Interop)\Sirenix.Serialization.dll;$(Interop)\ItemComponent.Types.dll" Private="false"/>
+  </ItemGroup>
+</Project>

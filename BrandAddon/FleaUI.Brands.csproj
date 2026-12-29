@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>1.9.12</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Client\FleaUI.Client.csproj" Private="false"/>
+    <None Update="Assets\*.png;items.json;brands.json;logo-styles.json;contrast-brands.json;brand-name-rules.json;name-fallback-exclusions.json" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

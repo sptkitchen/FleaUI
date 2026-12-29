@@ -1,0 +1,1936 @@
+{
+  "strike": {
+    "Aliases": [
+      "Strike Industries"
+    ]
+  },
+  "colt": {
+    "Aliases": [
+      "Colt"
+    ],
+    "Platform": true
+  },
+  "fort": {
+    "Aliases": [
+      "FORT",
+      "ФОРТ"
+    ],
+    "RequiredTitle": "(?:\\bFORT|ФОРТ)\\s+(?:Redut|Defender|Kiver|Killa|Goplit|Gladiator|Sherp|Raid|Voin|Редут|Дефендер|Кивер|Килла|Гоплит|Гладиатор|Шерп|Рейд|Воин)"
+  },
+  "magpul": {
+    "Aliases": [
+      "Magpul"
+    ]
+  },
+  "ferro": {
+    "Aliases": [
+      "Ferro Concepts"
+    ]
+  },
+  "crye": {
+    "Aliases": [
+      "Crye Precision"
+    ]
+  },
+  "tactical511": {
+    "Aliases": [
+      "5.11 Tactical"
+    ]
+  },
+  "trijicon": {
+    "Aliases": [
+      "Trijicon"
+    ]
+  },
+  "eotech": {
+    "Aliases": [
+      "EOTech"
+    ]
+  },
+  "hk": {
+    "Aliases": [
+      "Heckler & Koch",
+      "Heckler and Koch",
+      "HK"
+    ],
+    "Platform": true
+  },
+  "sig": {
+    "Aliases": [
+      "SIG Sauer",
+      "SIG"
+    ],
+    "Platform": true
+  },
+  "glock": {
+    "Aliases": [
+      "Glock"
+    ],
+    "Platform": true
+  },
+  "fn": {
+    "Aliases": [
+      "FN Herstal",
+      "FN"
+    ],
+    "Platform": true,
+    "RequiredTitle": "^(?!.*\\bX-17\\b)"
+  },
+  "zenitco": {
+    "Aliases": [
+      "Zenitco",
+      "Zenit",
+      "Зенитко"
+    ]
+  },
+  "surefire": {
+    "Aliases": [
+      "SureFire"
+    ]
+  },
+  "danieldefense": {
+    "Aliases": [
+      "Daniel Defense",
+      "Daniel Defence"
+    ]
+  },
+  "leupold": {
+    "Aliases": [
+      "Leupold"
+    ]
+  },
+  "holosun": {
+    "Aliases": [
+      "Holosun"
+    ]
+  },
+  "aimpoint": {
+    "Aliases": [
+      "Aimpoint"
+    ]
+  },
+  "geissele": {
+    "Aliases": [
+      "Geissele"
+    ]
+  },
+  "kac": {
+    "Aliases": [
+      "Knight's Armament",
+      "KAC"
+    ]
+  },
+  "hogue": {
+    "Aliases": [
+      "Hogue"
+    ]
+  },
+  "bt": {
+    "Aliases": [
+      "B&T",
+      "Brugger & Thomet",
+      "Brügger & Thomet"
+    ]
+  },
+  "bcm": {
+    "Aliases": [
+      "BCM"
+    ]
+  },
+  "cz": {
+    "Aliases": [
+      "CZ"
+    ],
+    "Platform": true
+  },
+  "steyr": {
+    "Aliases": [
+      "Steyr"
+    ],
+    "Platform": true
+  },
+  "accuracy": {
+    "Aliases": [
+      "Accuracy International"
+    ],
+    "Platform": true
+  },
+  "mysteryranch": {
+    "Aliases": [
+      "Mystery Ranch"
+    ]
+  },
+  "teamwendy": {
+    "Aliases": [
+      "Team Wendy"
+    ]
+  },
+  "iwi": {
+    "Aliases": [
+      "IWI"
+    ],
+    "Platform": true
+  },
+  "kalashnikov": {
+    "Aliases": [
+      "Kalashnikov",
+      "Калашников"
+    ],
+    "Platform": true,
+    "RequiredTitle": "^(?!.*\\b(?:PKM|PKP|PKTM|ПКМ|ПКП)\\b)"
+  },
+  "cheytac": {
+    "Aliases": [
+      "CheyTac"
+    ],
+    "Platform": true
+  },
+  "kriss": {
+    "Aliases": [
+      "KRISS"
+    ],
+    "Platform": true
+  },
+  "sako": {
+    "Aliases": [
+      "Sako"
+    ],
+    "Platform": true
+  },
+  "barrett": {
+    "Aliases": [
+      "Barrett"
+    ],
+    "Platform": true
+  },
+  "fab": {
+    "Aliases": [
+      "FAB Defense",
+      "FAB Defence"
+    ]
+  },
+  "reptilia": {
+    "Aliases": [
+      "Reptilia"
+    ]
+  },
+  "benelli": {
+    "Aliases": [
+      "Benelli"
+    ],
+    "Platform": true
+  },
+  "beretta": {
+    "Aliases": [
+      "Beretta"
+    ],
+    "Platform": true
+  },
+  "chiappa": {
+    "Aliases": [
+      "Chiappa"
+    ]
+  },
+  "dsarms": {
+    "Aliases": [
+      "DS Arms"
+    ],
+    "Platform": true
+  },
+  "lobaev": {
+    "Aliases": [
+      "Lobaev Arms"
+    ]
+  },
+  "magnumresearch": {
+    "Aliases": [
+      "Magnum Research"
+    ]
+  },
+  "remington": {
+    "Aliases": [
+      "Remington"
+    ],
+    "Platform": true
+  },
+  "ruger": {
+    "Aliases": [
+      "Ruger"
+    ],
+    "Platform": true
+  },
+  "zastava": {
+    "Aliases": [
+      "Zastava"
+    ],
+    "Platform": true
+  },
+  "arsarma": {
+    "Aliases": [
+      "Ars Arma"
+    ]
+  },
+  "galvion": {
+    "Aliases": [
+      "Galvion"
+    ]
+  },
+  "haley": {
+    "Aliases": [
+      "Haley Strategic"
+    ]
+  },
+  "hazard4": {
+    "Aliases": [
+      "Hazard 4"
+    ]
+  },
+  "highcom": {
+    "Aliases": [
+      "HighCom"
+    ]
+  },
+  "opscore": {
+    "Aliases": [
+      "Ops-Core"
+    ]
+  },
+  "revision": {
+    "Aliases": [
+      "Revision"
+    ]
+  },
+  "spiritus": {
+    "Aliases": [
+      "Spiritus Systems"
+    ]
+  },
+  "wartech": {
+    "Aliases": [
+      "WARTECH"
+    ]
+  },
+  "wileyx": {
+    "Aliases": [
+      "Wiley X"
+    ]
+  },
+  "meprolight": {
+    "Aliases": [
+      "Meprolight"
+    ]
+  },
+  "schmidt": {
+    "Aliases": [
+      "Schmidt & Bender"
+    ]
+  },
+  "swampfox": {
+    "Aliases": [
+      "SwampFox"
+    ]
+  },
+  "larue": {
+    "Aliases": [
+      "LaRue"
+    ]
+  },
+  "scalarworks": {
+    "Aliases": [
+      "Scalarworks"
+    ]
+  },
+  "vltor": {
+    "Aliases": [
+      "Vltor"
+    ]
+  },
+  "aac": {
+    "Aliases": [
+      "AAC"
+    ]
+  },
+  "aseutra": {
+    "Aliases": [
+      "Ase Utra"
+    ]
+  },
+  "cgs": {
+    "Aliases": [
+      "CGS"
+    ]
+  },
+  "huxwrx": {
+    "Aliases": [
+      "HUXWRX"
+    ]
+  },
+  "thunderbeast": {
+    "Aliases": [
+      "Thunder Beast Arms"
+    ]
+  },
+  "yhm": {
+    "Aliases": [
+      "Yankee Hill"
+    ]
+  },
+  "microtech": {
+    "Aliases": [
+      "Microtech"
+    ]
+  },
+  "armalite": {
+    "Aliases": [
+      "Armalite"
+    ],
+    "Platform": true
+  },
+  "browning": {
+    "Aliases": [
+      "Browning"
+    ]
+  },
+  "deserttech": {
+    "Aliases": [
+      "Desert Tech"
+    ]
+  },
+  "fbradom": {
+    "Aliases": [
+      "FB Łucznik Radom",
+      "Fabryka Broni",
+      "FB Radom"
+    ]
+  },
+  "keltec": {
+    "Aliases": [
+      "Kel-Tec"
+    ]
+  },
+  "orsis": {
+    "Aliases": [
+      "ORSIS"
+    ]
+  },
+  "rifledynamics": {
+    "Aliases": [
+      "Rifle Dynamics"
+    ]
+  },
+  "springfield": {
+    "Aliases": [
+      "Springfield Armory"
+    ],
+    "Platform": true
+  },
+  "surgeon": {
+    "Aliases": [
+      "Surgeon Rifles"
+    ]
+  },
+  "sword": {
+    "Aliases": [
+      "SWORD International"
+    ]
+  },
+  "atomicdefense": {
+    "Aliases": [
+      "Atomic Defense"
+    ]
+  },
+  "ballisticarmor": {
+    "Aliases": [
+      "Ballistic Armor Co"
+    ]
+  },
+  "blackhawk": {
+    "Aliases": [
+      "BlackHawk"
+    ]
+  },
+  "camelbak": {
+    "Aliases": [
+      "Camelbak"
+    ]
+  },
+  "firstspear": {
+    "Aliases": [
+      "First Spear"
+    ]
+  },
+  "lbt": {
+    "Aliases": [
+      "LBT"
+    ]
+  },
+  "pyramex": {
+    "Aliases": [
+      "Pyramex"
+    ]
+  },
+  "tasmanian": {
+    "Aliases": [
+      "Tasmanian Tiger"
+    ]
+  },
+  "velocity": {
+    "Aliases": [
+      "Velocity Systems"
+    ]
+  },
+  "salewa": {
+    "Aliases": [
+      "Salewa"
+    ]
+  },
+  "ar500": {
+    "Aliases": [
+      "AR500",
+      "Armored Republic"
+    ]
+  },
+  "burris": {
+    "Aliases": [
+      "Burris"
+    ]
+  },
+  "march": {
+    "Aliases": [
+      "DEON"
+    ]
+  },
+  "flir": {
+    "Aliases": [
+      "FLIR"
+    ]
+  },
+  "npz": {
+    "Aliases": [
+      "NPZ"
+    ]
+  },
+  "safariland": {
+    "Aliases": [
+      "Safariland"
+    ]
+  },
+  "arms": {
+    "Aliases": [
+      "A.R.M.S."
+    ]
+  },
+  "aeroknox": {
+    "Aliases": [
+      "Aeroknox"
+    ]
+  },
+  "axelson": {
+    "Aliases": [
+      "Axelson Tactical"
+    ]
+  },
+  "b5": {
+    "Aliases": [
+      "B5 Systems"
+    ]
+  },
+  "badger": {
+    "Aliases": [
+      "Badger Ordnance"
+    ]
+  },
+  "centurion": {
+    "Aliases": [
+      "Centurion Arms"
+    ]
+  },
+  "corvus": {
+    "Aliases": [
+      "Corvus Defensio"
+    ]
+  },
+  "kinetic": {
+    "Aliases": [
+      "Kinetic"
+    ]
+  },
+  "leapers": {
+    "Aliases": [
+      "Leapers"
+    ]
+  },
+  "noveske": {
+    "Aliases": [
+      "Noveske"
+    ]
+  },
+  "railscales": {
+    "Aliases": [
+      "Railscales"
+    ]
+  },
+  "rsregulate": {
+    "Aliases": [
+      "RS Regulate"
+    ]
+  },
+  "surecycle": {
+    "Aliases": [
+      "Sure Cycle"
+    ]
+  },
+  "tdiarms": {
+    "Aliases": [
+      "TDI Arms"
+    ]
+  },
+  "tws": {
+    "Aliases": [
+      "TWS"
+    ]
+  },
+  "unitedcutlery": {
+    "Aliases": [
+      "United Cutlery"
+    ]
+  },
+  "xproducts": {
+    "Aliases": [
+      "X Products"
+    ]
+  },
+  "rotor43": {
+    "Aliases": [
+      "Rotor 43"
+    ]
+  },
+  "cmmg": {
+    "Aliases": [
+      "CMMG"
+    ]
+  },
+  "directaction": {
+    "Aliases": [
+      "Direct Action"
+    ]
+  },
+  "steiner": {
+    "Aliases": [
+      "Steiner"
+    ]
+  },
+  "milkor": {
+    "Aliases": [
+      "Milkor"
+    ]
+  },
+  "molot": {
+    "Aliases": [
+      "Molot"
+    ],
+    "Platform": true
+  },
+  "smithwesson": {
+    "Aliases": [
+      "Smith & Wesson"
+    ]
+  },
+  "toz": {
+    "Aliases": [
+      "TOZ"
+    ],
+    "Platform": true
+  },
+  "wilsoncombat": {
+    "Aliases": [
+      "Wilson Combat"
+    ]
+  },
+  "cniitm": {
+    "Aliases": [
+      "TsNIItochmash"
+    ]
+  },
+  "oakley": {
+    "Aliases": [
+      "Oakley"
+    ]
+  },
+  "stich": {
+    "Aliases": [
+      "Stich Profi"
+    ]
+  },
+  "armytek": {
+    "Aliases": [
+      "Armytek"
+    ]
+  },
+  "blklbl": {
+    "Aliases": [
+      "BLK LBL"
+    ]
+  },
+  "mdt": {
+    "Aliases": [
+      "MDT"
+    ]
+  },
+  "norotos": {
+    "Aliases": [
+      "Norotos"
+    ]
+  },
+  "pufgun": {
+    "Aliases": [
+      "PUFGUN"
+    ]
+  },
+  "tonisystem": {
+    "Aliases": [
+      "Toni System"
+    ]
+  },
+  "troy": {
+    "Aliases": [
+      "TROY",
+      "Troy Industries"
+    ]
+  },
+  "silencerco": {
+    "Aliases": [
+      "SilencerCo"
+    ]
+  },
+  "ontario": {
+    "Aliases": [
+      "Ontario Knife Company"
+    ]
+  },
+  "sog": {
+    "Aliases": [
+      "SOG"
+    ]
+  },
+  "omnitech": {
+    "Aliases": [
+      "OmniTech"
+    ]
+  },
+  "armaco": {
+    "Aliases": [
+      "Armaco Industries"
+    ]
+  },
+  "henry": {
+    "Aliases": [
+      "Henry Repeating Arms"
+    ]
+  },
+  "zid": {
+    "Aliases": [
+      "ZiD"
+    ]
+  },
+  "kbp": {
+    "Aliases": [
+      "KBP"
+    ]
+  },
+  "classcom": {
+    "Aliases": [
+      "NPP KlASS"
+    ]
+  },
+  "triplek": {
+    "Aliases": [
+      "Triple K"
+    ]
+  },
+  "howa": {
+    "Aliases": [
+      "Howa"
+    ],
+    "Platform": true
+  },
+  "marlin": {
+    "Aliases": [
+      "Marlin"
+    ],
+    "Platform": true
+  },
+  "mossberg": {
+    "Aliases": [
+      "Mossberg"
+    ],
+    "Platform": true
+  },
+  "belomo": {
+    "Aliases": [
+      "BelOMO"
+    ]
+  },
+  "hensoldt": {
+    "Aliases": [
+      "Hensoldt"
+    ]
+  },
+  "insight": {
+    "Aliases": [
+      "Insight"
+    ]
+  },
+  "kmz": {
+    "Aliases": [
+      "KMZ"
+    ]
+  },
+  "l3harris": {
+    "Aliases": [
+      "L3Harris"
+    ]
+  },
+  "nightforce": {
+    "Aliases": [
+      "Nightforce"
+    ]
+  },
+  "opsmen": {
+    "Aliases": [
+      "OPSMEN"
+    ]
+  },
+  "vomz": {
+    "Aliases": [
+      "VOMZ"
+    ]
+  },
+  "addley": {
+    "Aliases": [
+      "Addley Precision"
+    ]
+  },
+  "arsenal": {
+    "Aliases": [
+      "Arsenal"
+    ],
+    "RequiredTitle": "^Arsenal (?!storage)|\\bArsenal (?:SAM|AR-M|SLR-)"
+  },
+  "hb": {
+    "Aliases": [
+      "HB Industries"
+    ]
+  },
+  "lancer": {
+    "Aliases": [
+      "Lancer"
+    ]
+  },
+  "pmm": {
+    "Aliases": [
+      "Parker Mountain Machine"
+    ]
+  },
+  "precisionarmament": {
+    "Aliases": [
+      "Precision Armament"
+    ]
+  },
+  "sai": {
+    "Aliases": [
+      "Salient Arms International"
+    ]
+  },
+  "wilcox": {
+    "Aliases": [
+      "Wilcox"
+    ]
+  },
+  "gemtech": {
+    "Aliases": [
+      "Gemtech"
+    ]
+  },
+  "cci": {
+    "Aliases": [
+      "CCI"
+    ]
+  },
+  "bazalt": {
+    "Aliases": [
+      "NPO Bazalt"
+    ]
+  },
+  "tskib": {
+    "Aliases": [
+      "TsKIB"
+    ]
+  },
+  "ferfrans": {
+    "Aliases": [
+      "Ferfrans"
+    ]
+  },
+  "highstandard": {
+    "Aliases": [
+      "High Standard"
+    ]
+  },
+  "staccato": {
+    "Aliases": [
+      "Staccato"
+    ],
+    "Platform": true
+  },
+  "ess": {
+    "Aliases": [
+      "ESS"
+    ]
+  },
+  "armasight": {
+    "Aliases": [
+      "Armasight"
+    ]
+  },
+  "sordin": {
+    "Aliases": [
+      "MSA Sordin"
+    ]
+  },
+  "polymer80": {
+    "Aliases": [
+      "Polymer80"
+    ]
+  },
+  "razorarms": {
+    "Aliases": [
+      "Razor Arms"
+    ]
+  },
+  "cugir": {
+    "Aliases": [
+      "Cugir"
+    ]
+  },
+  "theakguy": {
+    "Aliases": [
+      "The AK Guy"
+    ],
+    "Platform": true
+  },
+  "minebea": {
+    "Aliases": [
+      "Minebea"
+    ],
+    "Platform": true
+  },
+  "3vgear": {
+    "Aliases": [
+      "3V Gear"
+    ]
+  },
+  "atlantarmour": {
+    "Aliases": [
+      "Atlant Armour"
+    ]
+  },
+  "eaglealliedindustries": {
+    "Aliases": [
+      "Eagle Allied Industries"
+    ]
+  },
+  "jackpyke": {
+    "Aliases": [
+      "Jack Pyke"
+    ]
+  },
+  "gatorz": {
+    "Aliases": [
+      "Gatorz"
+    ]
+  },
+  "soe": {
+    "Aliases": [
+      "SOE"
+    ]
+  },
+  "ncstar": {
+    "Aliases": [
+      "NcSTAR"
+    ]
+  },
+  "peltor": {
+    "Aliases": [
+      "Peltor"
+    ]
+  },
+  "walkers": {
+    "Aliases": [
+      "Walker's"
+    ]
+  },
+  "alexanderarms": {
+    "Aliases": [
+      "Alexander Arms"
+    ]
+  },
+  "arisaka": {
+    "Aliases": [
+      "Arisaka"
+    ]
+  },
+  "caa": {
+    "Aliases": [
+      "CAA"
+    ]
+  },
+  "deltatek": {
+    "Aliases": [
+      "Delta-Tek"
+    ]
+  },
+  "dlgtactical": {
+    "Aliases": [
+      "DLG Tactical"
+    ]
+  },
+  "doublestar": {
+    "Aliases": [
+      "DoubleStar"
+    ]
+  },
+  "miltec": {
+    "Aliases": [
+      "MIL-TEC"
+    ]
+  },
+  "nfm": {
+    "Aliases": [
+      "NFM"
+    ]
+  },
+  "globalordnance": {
+    "Aliases": [
+      "Global Ordnance"
+    ]
+  },
+  "heraarms": {
+    "Aliases": [
+      "Hera Arms"
+    ]
+  },
+  "jmac": {
+    "Aliases": [
+      "JMac"
+    ]
+  },
+  "jpenterprises": {
+    "Aliases": [
+      "JP Enterprises"
+    ]
+  },
+  "maspindustries": {
+    "Aliases": [
+      "MASP Industries"
+    ]
+  },
+  "mecgar": {
+    "Aliases": [
+      "Mec-Gar"
+    ]
+  },
+  "mesatactical": {
+    "Aliases": [
+      "Mesa Tactical"
+    ]
+  },
+  "f5mfg": {
+    "Aliases": [
+      "F5 MFG"
+    ]
+  },
+  "sbtactical": {
+    "Aliases": [
+      "SB Tactical"
+    ]
+  },
+  "truglo": {
+    "Aliases": [
+      "TruGlo"
+    ]
+  },
+  "gbrs": {
+    "Aliases": [
+      "GBRS"
+    ]
+  },
+  "odinworks": {
+    "Aliases": [
+      "Odin Works"
+    ]
+  },
+  "windhamweaponry": {
+    "Aliases": [
+      "Windham Weaponry"
+    ]
+  },
+  "xssights": {
+    "Aliases": [
+      "XS Sights"
+    ]
+  },
+  "zev": {
+    "Aliases": [
+      "ZEV"
+    ]
+  },
+  "kabar": {
+    "Aliases": [
+      "KA-BAR"
+    ]
+  },
+  "unitytactical": {
+    "Aliases": [
+      "Unity Tactical"
+    ]
+  },
+  "pgmprecision": {
+    "Aliases": [
+      "PGM Precision"
+    ]
+  },
+  "gentex": {
+    "Aliases": [
+      "Gentex"
+    ]
+  },
+  "ergo": {
+    "Aliases": [
+      "ERGO"
+    ],
+    "RequiredTitle": "\\bERGO\\b"
+  },
+  "sso": {
+    "Aliases": [
+      "SSO"
+    ]
+  },
+  "lmt": {
+    "Aliases": [
+      "LMT"
+    ]
+  },
+  "tarantactical": {
+    "Aliases": [
+      "Taran Tactical"
+    ]
+  },
+  "rangerpointprecision": {
+    "Aliases": [
+      "Ranger Point Precision"
+    ]
+  },
+  "midwest": {
+    "Aliases": [
+      "Midwest Industries"
+    ]
+  },
+  "palmettostatearmory": {
+    "Aliases": [
+      "Palmetto State Armory"
+    ],
+    "Platform": true
+  },
+  "radian": {
+    "Aliases": [
+      "Radian"
+    ]
+  },
+  "eberlestock": {
+    "Aliases": [
+      "Eberlestock"
+    ]
+  },
+  "sag": {
+    "Aliases": [
+      "SAG"
+    ]
+  },
+  "abarms": {
+    "Aliases": [
+      "AB Arms"
+    ]
+  },
+  "tangodown": {
+    "Aliases": [
+      "TangoDown"
+    ]
+  },
+  "precisionreflex": {
+    "Aliases": [
+      "Precision Reflex"
+    ]
+  },
+  "griffinarmament": {
+    "Aliases": [
+      "Griffin Armament"
+    ]
+  },
+  "ottercreeklabs": {
+    "Aliases": [
+      "Otter Creek Labs"
+    ]
+  },
+  "norinco": {
+    "Aliases": [
+      "Norinco"
+    ],
+    "Platform": true
+  },
+  "harris": {
+    "Aliases": [
+      "Harris"
+    ],
+    "RequiredTitle": "^Harris\\b"
+  },
+  "ptr": {
+    "Aliases": [
+      "PTR"
+    ]
+  },
+  "ballisticadvantage": {
+    "Aliases": [
+      "Ballistic Advantage"
+    ]
+  },
+  "kci": {
+    "Aliases": [
+      "KCI"
+    ]
+  },
+  "ratworx": {
+    "Aliases": [
+      "RAT Worx"
+    ]
+  },
+  "pikearms": {
+    "Aliases": [
+      "Pike Arms"
+    ]
+  },
+  "elcan": {
+    "Aliases": [
+      "ELCAN"
+    ]
+  },
+  "promag": {
+    "Aliases": [
+      "ProMag"
+    ]
+  },
+  "hexagon": {
+    "Aliases": [
+      "Hexagon"
+    ]
+  },
+  "valmet": {
+    "Aliases": [
+      "Valmet"
+    ],
+    "Platform": true
+  },
+  "allenengineering": {
+    "Aliases": [
+      "Allen Engineering"
+    ]
+  },
+  "sightmount": {
+    "Aliases": [
+      "Sight Mount"
+    ],
+    "RequiredTitle": "\\bSight Mount (?:220-239|rear sight)\\b"
+  },
+  "lonewolf": {
+    "Aliases": [
+      "Lone Wolf"
+    ]
+  },
+  "mft": {
+    "Aliases": [
+      "Mission First Tactical",
+      "MFT"
+    ]
+  },
+  "phase5": {
+    "Aliases": [
+      "Phase5"
+    ]
+  },
+  "triarc": {
+    "Aliases": [
+      "Triarc"
+    ]
+  },
+  "maxim": {
+    "Aliases": [
+      "Maxim"
+    ]
+  },
+  "stark": {
+    "Aliases": [
+      "Stark"
+    ]
+  },
+  "slr": {
+    "Aliases": [
+      "SLR Rifleworks",
+      "SLR ION"
+    ]
+  },
+  "aimsports": {
+    "Aliases": [
+      "AIM Sports"
+    ]
+  },
+  "a3tactical": {
+    "Aliases": [
+      "A3 Tactical"
+    ],
+    "RequiredTitle": "\\bA3 Tactical\\b"
+  },
+  "pws": {
+    "Aliases": [
+      "PWS"
+    ]
+  },
+  "srvv": {
+    "Aliases": [
+      "SRVV"
+    ]
+  },
+  "tyrantdesigns": {
+    "Aliases": [
+      "Tyrant Designs"
+    ]
+  },
+  "uspalm": {
+    "Aliases": [
+      "US Palm"
+    ]
+  },
+  "mtek": {
+    "Aliases": [
+      "MTEK"
+    ]
+  },
+  "devtac": {
+    "Aliases": [
+      "DevTac"
+    ]
+  },
+  "monstrumtactical": {
+    "Aliases": [
+      "Monstrum Tactical"
+    ]
+  },
+  "rainierarms": {
+    "Aliases": [
+      "Rainier Arms"
+    ]
+  },
+  "spikestactical": {
+    "Aliases": [
+      "Spikes Tactical"
+    ]
+  },
+  "stngr": {
+    "Aliases": [
+      "STNGR"
+    ]
+  },
+  "uniquears": {
+    "Aliases": [
+      "Unique-ARs"
+    ]
+  },
+  "yetiwurks": {
+    "Aliases": [
+      "Yeti Wurks"
+    ]
+  },
+  "armacon": {
+    "Aliases": [
+      "Armacon"
+    ]
+  },
+  "cncguns": {
+    "Aliases": [
+      "CNC Guns"
+    ]
+  },
+  "umtactical": {
+    "Aliases": [
+      "UM Tactical"
+    ]
+  },
+  "fortis": {
+    "Aliases": [
+      "Fortis"
+    ]
+  },
+  "serbu": {
+    "Aliases": [
+      "Serbu"
+    ]
+  },
+  "eliteiron": {
+    "Aliases": [
+      "Elite Iron"
+    ]
+  },
+  "choate": {
+    "Aliases": [
+      "CHOATE"
+    ]
+  },
+  "anarchyoutdoors": {
+    "Aliases": [
+      "Anarchy Outdoors"
+    ]
+  },
+  "wittmachine": {
+    "Aliases": [
+      "Witt Machine"
+    ]
+  },
+  "shockwave": {
+    "Aliases": [
+      "Shockwave"
+    ]
+  },
+  "caspianarms": {
+    "Aliases": [
+      "Caspian Arms"
+    ]
+  },
+  "smithenterprise": {
+    "Aliases": [
+      "Smith Enterprise"
+    ]
+  },
+  "falke": {
+    "Aliases": [
+      "FALKE"
+    ]
+  },
+  "sandsprecision": {
+    "Aliases": [
+      "S&S Precision"
+    ]
+  },
+  "zulunylongear": {
+    "Aliases": [
+      "Zulu Nylon Gear"
+    ]
+  },
+  "mfi": {
+    "Aliases": [
+      "MFI"
+    ]
+  },
+  "aklysdefense": {
+    "Aliases": [
+      "Aklys Defense"
+    ]
+  },
+  "alphadog": {
+    "Aliases": [
+      "Alpha Dog"
+    ]
+  },
+  "brt": {
+    "Aliases": [
+      "BRT"
+    ]
+  },
+  "cmore": {
+    "Aliases": [
+      "C-More"
+    ]
+  },
+  "ati": {
+    "Aliases": [
+      "ATI"
+    ]
+  },
+  "novak": {
+    "Aliases": [
+      "Novak"
+    ]
+  },
+  "tacfire": {
+    "Aliases": [
+      "Tacfire"
+    ]
+  },
+  "weigand": {
+    "Aliases": [
+      "Weigand"
+    ]
+  },
+  "ultimak": {
+    "Aliases": [
+      "UltiMAK"
+    ]
+  },
+  "tommybuilt": {
+    "Aliases": [
+      "Tommy Built"
+    ]
+  },
+  "zmz": {
+    "Aliases": [
+      "ZMZ"
+    ]
+  },
+  "dlptactical": {
+    "Aliases": [
+      "DLP Tactical"
+    ]
+  },
+  "matech": {
+    "Aliases": [
+      "MaTech"
+    ]
+  },
+  "customsmithmanufacturing": {
+    "Aliases": [
+      "Custom Smith Manufacturing"
+    ]
+  },
+  "torreypineslogic": {
+    "Aliases": [
+      "Torrey Pines Logic"
+    ]
+  },
+  "miltac": {
+    "Aliases": [
+      "Mil-Tac"
+    ]
+  },
+  "ringsight": {
+    "Aliases": [
+      "Ring Sight"
+    ]
+  },
+  "awc": {
+    "Aliases": [
+      "AWC"
+    ]
+  },
+  "vortex": {
+    "Aliases": [
+      "Vortex Optics",
+      "Vortex Razor",
+      "Vortex Ranger",
+      "Vortex Golden Eagle",
+      "Vortex Spitfire",
+      "Vortex Viper",
+      "Vortex Crossfire",
+      "Vortex Strike Eagle"
+    ]
+  },
+  "bulletec": {
+    "Aliases": [
+      "Bulletec"
+    ]
+  },
+  "km": {
+    "Aliases": [
+      "K&M"
+    ]
+  },
+  "alfaarms": {
+    "Aliases": [
+      "Alfa Arms"
+    ]
+  },
+  "tacticaladvantagearmory": {
+    "Aliases": [
+      "Tactical Advantage Armory"
+    ]
+  },
+  "keenoarms": {
+    "Aliases": [
+      "Keeno Arms"
+    ]
+  },
+  "samson": {
+    "Aliases": [
+      "Samson"
+    ]
+  },
+  "rtm": {
+    "Aliases": [
+      "RTM"
+    ]
+  },
+  "soyuztm": {
+    "Aliases": [
+      "Soyuz-TM"
+    ]
+  },
+  "anatactical": {
+    "Aliases": [
+      "ANA Tactical"
+    ]
+  },
+  "izhmekh": {
+    "Aliases": [
+      "Izhmekh"
+    ]
+  },
+  "recknagel": {
+    "Aliases": [
+      "Recknagel"
+    ]
+  },
+  "lonestar": {
+    "Aliases": [
+      "Lone Star"
+    ],
+    "Platform": true
+  },
+  "deadringer": {
+    "Aliases": [
+      "Dead Ringer"
+    ]
+  },
+  "axion": {
+    "Aliases": [
+      "Axion",
+      "Аксион"
+    ]
+  },
+  "carver": {
+    "Aliases": [
+      "CARVER"
+    ]
+  },
+  "tapco": {
+    "Aliases": [
+      "TAPCO"
+    ]
+  },
+  "hartman": {
+    "Aliases": [
+      "Hartman"
+    ]
+  },
+  "f1firearms": {
+    "Aliases": [
+      "F1 Firearms"
+    ]
+  },
+  "coretac": {
+    "Aliases": [
+      "Coretac"
+    ]
+  },
+  "damageindustries": {
+    "Aliases": [
+      "Damage Industries"
+    ]
+  },
+  "gladman": {
+    "Aliases": [
+      "Gladman"
+    ]
+  },
+  "lac": {
+    "Aliases": [
+      "L.A.C."
+    ]
+  },
+  "leadstararms": {
+    "Aliases": [
+      "Lead Star Arms"
+    ]
+  },
+  "fostech": {
+    "Aliases": [
+      "FosTecH"
+    ]
+  },
+  "ieamiloptics": {
+    "Aliases": [
+      "IEA Mil-Optics"
+    ]
+  },
+  "valday": {
+    "Aliases": [
+      "Valday"
+    ]
+  },
+  "dynaforce": {
+    "Aliases": [
+      "Dynaforce"
+    ]
+  },
+  "diamondage": {
+    "Aliases": [
+      "Diamond Age"
+    ]
+  },
+  "bofors": {
+    "Aliases": [
+      "Bofors Carl Gustav"
+    ]
+  },
+  "unv": {
+    "Aliases": [
+      "UNV"
+    ]
+  },
+  "guncustomtuning": {
+    "Aliases": [
+      "Gun Custom Tuning"
+    ]
+  },
+  "tjscustomgunworks": {
+    "Aliases": [
+      "TJ's Custom Gunworks"
+    ]
+  },
+  "gtac": {
+    "Aliases": [
+      "GTAC"
+    ]
+  },
+  "kgb": {
+    "Aliases": [
+      "Kraft Gun Builders",
+      "KGB"
+    ]
+  },
+  "millerbros": {
+    "Aliases": [
+      "Miller Bros"
+    ]
+  },
+  "warsport": {
+    "Aliases": [
+      "War Sport"
+    ]
+  },
+  "adar": {
+    "Aliases": [
+      "ADAR"
+    ],
+    "Platform": true
+  },
+  "2aarmament": {
+    "Aliases": [
+      "2A Armament"
+    ]
+  },
+  "sti": {
+    "Aliases": [
+      "STI"
+    ]
+  },
+  "speedfeed": {
+    "Aliases": [
+      "SpeedFeed"
+    ]
+  },
+  "taktikatula": {
+    "Aliases": [
+      "Taktika Tula"
+    ]
+  },
+  "akademia": {
+    "Aliases": [
+      "AKademia"
+    ]
+  },
+  "cyclone": {
+    "Aliases": [
+      "Central Research Institute Cyclone"
+    ]
+  },
+  "pachmayr": {
+    "Aliases": [
+      "Pachmayr"
+    ]
+  },
+  "sageinternational": {
+    "Aliases": [
+      "SAGE International"
+    ]
+  },
+  "reflexsuppressors": {
+    "Aliases": [
+      "Reflex Suppressors"
+    ]
+  },
+  "gruppa99": {
+    "Aliases": [
+      "Gruppa 99"
+    ]
+  },
+  "lar": {
+    "Aliases": [
+      "LAR"
+    ],
+    "Platform": true
+  },
+  "naroharms": {
+    "Aliases": [
+      "Naroh Arms"
+    ]
+  },
+  "flyye": {
+    "Aliases": [
+      "Flyye"
+    ]
+  },
+  "dioptical": {
+    "Aliases": [
+      "DI Optical"
+    ]
+  },
+  "aimtech": {
+    "Aliases": [
+      "Aimtech"
+    ]
+  },
+  "barnaul": {
+    "Aliases": [
+      "Barnaul Cartridge Plant"
+    ]
+  },
+  "capco": {
+    "Aliases": [
+      "Capco"
+    ]
+  },
+  "customarms": {
+    "Aliases": [
+      "Custom Arms"
+    ]
+  },
+  "amega": {
+    "Aliases": [
+      "Amega"
+    ]
+  },
+  "vikingtactics": {
+    "Aliases": [
+      "Viking Tactics"
+    ]
+  },
+  "tulacartridgeworks": {
+    "Aliases": [
+      "Tula Cartridge Works"
+    ]
+  },
+  "betacompany": {
+    "Aliases": [
+      "Beta Company"
+    ]
+  },
+  "ulyanovskcartridgeworks": {
+    "Aliases": [
+      "Ulyanovsk Cartridge Works"
+    ]
+  },
+  "taccom": {
+    "Aliases": [
+      "TACCOM"
+    ]
+  },
+  "rrweaponsystems": {
+    "Aliases": [
+      "R&R Weapon Systems"
+    ]
+  },
+  "vector7": {
+    "Aliases": [
+      "Vector 7"
+    ]
+  },
+  "arbalet": {
+    "Aliases": [
+      "Arbalet"
+    ]
+  },
+  "customguns": {
+    "Aliases": [
+      "Custom Guns"
+    ]
+  },
+  "irregular": {
+    "Aliases": [
+      "Irregular Defense"
+    ]
+  },
+  "tacticalideas": {
+    "Aliases": [
+      "Tactical Ideas"
+    ]
+  },
+  "stormwerkz": {
+    "Aliases": [
+      "StormWerkz"
+    ]
+  },
+  "tacticaldynamics": {
+    "Aliases": [
+      "Tactical Dynamics"
+    ]
+  },
+  "itloptronics": {
+    "Aliases": [
+      "ITL Optronics",
+      "ITL MARS"
+    ]
+  },
+  "vezhlivyystrelok": {
+    "Aliases": [
+      "Vezhlivyy Strelok"
+    ]
+  },
+  "vendettaprecision": {
+    "Aliases": [
+      "Vendetta Precision"
+    ]
+  },
+  "azimut": {
+    "Aliases": [
+      "Azimut"
+    ]
+  },
+  "lynxarms": {
+    "Aliases": [
+      "Lynx Arms"
+    ]
+  },
+  "farrowtech": {
+    "Aliases": [
+      "Farrow Tech"
+    ]
+  },
+  "imperialarms": {
+    "Aliases": [
+      "Imperial Arms Co",
+      "EFFEN 90"
+    ]
+  },
+  "excessarms": {
+    "Aliases": [
+      "Excess Arms"
+    ]
+  }
+}

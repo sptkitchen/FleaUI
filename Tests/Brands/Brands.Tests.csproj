@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../BrandAddon/BrandNameResolver.cs" Link="BrandNameResolver.cs"/>
+    <Compile Include="../../BrandAddon/LogoStyleMath.cs" Link="LogoStyleMath.cs"/>
+    <None Include="../../BrandAddon/brand-name-rules.json;../../BrandAddon/items.json;../../BrandAddon/brands.json"
+          Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

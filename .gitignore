@@ -1,0 +1,17 @@
+bin/
+obj/
+dist/
+.vs/
+.idea/
+*.user
+*.suo
+*.cfg
+*.log
+*.zip
+*.pdb
+*.dll
+*.exe
+**/__pycache__/
+BrandAddon/logo-overrides.json
+BrandAddon/Assets/
+BrandAddon/LOGO-SOURCES.md

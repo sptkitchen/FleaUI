@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Library</OutputType>
+    <Version>0.5.15</Version>
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Runtime)\SPTarkov.Common.dll;$(Runtime)\SPTarkov.DI.dll;$(Runtime)\SPTarkov.Server.Core.dll;$(Runtime)\SemanticVersioning.dll" Private="false" />
+  </ItemGroup>
+</Project>
